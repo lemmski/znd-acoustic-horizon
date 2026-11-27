@@ -1,0 +1,23 @@
+# Lean 4 / Lake build caches and downloaded packages
+.lake/
+build/
+lake-packages/
+*.olean
+*.ilean
+*.trace
+*.hash
+elan-init.ps1
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~

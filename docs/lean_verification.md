@@ -220,17 +220,17 @@ File: `e:\workspace\znd-experiments\ZndDetonation\PathologicalFrobenius.lean` (p
 | 95 | `A_4x4_mul_inv` | 802 | Exact matrix inverse $`A_{4\times 4} A_{4\times 4}^{-1} = I_4`$ away from sonic/contact singularities | `[propext, Classical.choice, Quot.sound]` |
 | 96 | `det_sub_conj` | 838 | Similarity invariance $`\det(rI - P M Q) = \det(rI - M)`$ for $`PQ = I = QP`$ | `[propext, Classical.choice, Quot.sound]` |
 | 97 | `C_pole_from_primitive_B_pole` | 880 | Characteristic projection of the $`\nu = 1/2`$ $`O(1/\xi)`$ reaction-pole matrix $`B_{\text{pole}}`$ | `[propext, Classical.choice, Quot.sound]` |
-| 98 | `frobenius_4x4_nu_half_spectrum_field` | 907 | Exact $`4\times 4`$ $`\nu = 1/2`$ Frobenius indicial polynomial over any field $`\Bbbk`$ | `[propext, Classical.choice, Quot.sound]` |
+| 98 | `frobenius_4x4_nu_half_spectrum_field` | 907 | Exact $`4\times 4`$ $`\nu = 1/2`$ Frobenius indicial polynomial over any field $`\mathbb{F}`$ | `[propext, Classical.choice, Quot.sound]` |
 | 99 | `frobenius_4x4_nu_half_spectrum` | 949 | Exact $`4\times 4`$ $`\nu = 1/2`$ Frobenius spectrum over $`\mathbb{R}`$: $`\{-1 - s/\kappa, 1, 0, 0\}`$ | `[propext, Classical.choice, Quot.sound]` |
 | 100 | `frobenius_4x4_nu_half_spectrum_complex` | 978 | Exact $`4\times 4`$ $`\nu = 1/2`$ Frobenius spectrum over $`\mathbb{C}`$: $`\{-1 - s/\kappa, 1, 0, 0\}`$ | `[propext, Classical.choice, Quot.sound]` |
 | 101 | `P_5x5_mul_Q_5x5` | 1022 | Right inverse $`P_{5\times 5} Q_{5\times 5} = I_5`$ | `[propext, Classical.choice, Quot.sound]` |
 | 102 | `Q_5x5_mul_P_5x5` | 1029 | Left inverse $`Q_{5\times 5} P_{5\times 5} = I_5`$ | `[propext, Classical.choice, Quot.sound]` |
 | 103 | `Q_5x5_mul_A_5x5_mul_P_5x5` | 1036 | Exact characteristic diagonalization $`Q_{5\times 5} A_{5\times 5} P_{5\times 5} = \mathrm{diag}(u-c, u+c, u, u, u)`$ | `[propext, Classical.choice, Quot.sound]` |
 | 104 | `A_5x5_mul_inv` | 1043 | Exact matrix inverse $`A_{5\times 5} A_{5\times 5}^{-1} = I_5`$ | `[propext, Classical.choice, Quot.sound]` |
-| 105 | `frobenius_5x5_pathological_spectrum_field` | 1106 | Exact $`5\times 5`$ pathological two-step Frobenius indicial polynomial over any field $`\Bbbk`$ | `[propext, Classical.choice, Quot.sound]` |
+| 105 | `frobenius_5x5_pathological_spectrum_field` | 1106 | Exact $`5\times 5`$ pathological two-step Frobenius indicial polynomial over any field $`\mathbb{F}`$ | `[propext, Classical.choice, Quot.sound]` |
 | 106 | `frobenius_5x5_pathological_spectrum` | 1167 | Exact $`5\times 5`$ pathological Frobenius spectrum over $`\mathbb{R}`$: $`\{-1 - s/\kappa_*, 0, 0, 0, 0\}`$ | `[propext, Classical.choice, Quot.sound]` |
 | 107 | `frobenius_5x5_pathological_spectrum_complex` | 1196 | Exact $`5\times 5`$ pathological Frobenius spectrum over $`\mathbb{C}`$: $`\{-1 - s/\kappa_*, 0, 0, 0, 0\}`$ | `[propext, Classical.choice, Quot.sound]` |
-| 108 | `frobenius_4x4_curved_spectrum_field` | 1246 | Exact $`4\times 4`$ curved weakly-2D Frobenius indicial polynomial over any field $`\Bbbk`$ | `[propext, Classical.choice, Quot.sound]` |
+| 108 | `frobenius_4x4_curved_spectrum_field` | 1246 | Exact $`4\times 4`$ curved weakly-2D Frobenius indicial polynomial over any field $`\mathbb{F}`$ | `[propext, Classical.choice, Quot.sound]` |
 | 109 | `frobenius_4x4_curved_spectrum` | 1299 | Exact $`4\times 4`$ curved Frobenius spectrum over $`\mathbb{R}`$: $`\{-1 - s/\kappa_{\text{curved}}, 0, 0, 0\}`$ | `[propext, Classical.choice, Quot.sound]` |
 | 110 | `frobenius_4x4_curved_spectrum_complex` | 1325 | Exact $`4\times 4`$ curved Frobenius spectrum over $`\mathbb{C}`$: $`\{-1 - s/\kappa_{\text{curved}}, 0, 0, 0\}`$ | `[propext, Classical.choice, Quot.sound]` |
 | 111 | `tendsto_xi_smul_A_4x4_inv` | 1364 | Analytic `Filter.Tendsto` residue limit $`\lim_{\xi\to 0} \xi A_{4\times 4}(\xi)^{-1} = -\frac{1}{\kappa} P_{4\times 4} E_{00} Q_{4\times 4}`$ | `[propext, Classical.choice, Quot.sound]` |
